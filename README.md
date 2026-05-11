@@ -1,2 +1,2 @@
-# titanic-survival-prediction
-Predict passenger survival on the Titanic using TensorFlow and a neural network classification model.
+# Titanic Survival Prediction Model
+Predicting passenger survival on the Titanic using TensorFlow and Neural Networks.
