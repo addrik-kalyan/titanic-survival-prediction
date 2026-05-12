@@ -21,6 +21,3 @@ To learn the fundamentals of machine learning by building a binary classificatio
 
 ## Dataset
 The Titanic dataset is commonly used for beginner machine learning projects and contains passenger information from the :contentReference[oaicite:0]{index=0}.
-
-## Author
-Built as part of my machine learning learning journey.
